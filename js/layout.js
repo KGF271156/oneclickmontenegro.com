@@ -35,8 +35,6 @@
       '<a href="' + ROOT + 'index.html" class="logo"><span class="mark"></span> OneClick Montenegro</a>' +
       '<nav class="main-nav" aria-label="Main">' + links() + '</nav>' +
       '<div class="header-actions">' +
-      '<a href="' + ROOT + 'index.html#join" class="btn btn-outline">Sign in</a>' +
-      '<a href="' + ROOT + 'index.html#join" class="btn btn-primary">Create my Montenegro</a>' +
       '</div>' +
       '<button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="mobile-nav">&#9776;</button>' +
       '</div>' +
