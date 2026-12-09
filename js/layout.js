@@ -58,7 +58,7 @@
   }
 
   /* ---------- wiring ---------- */
-  /* Rippling red field with a gold fringe band in every hero banner. */
+  /* Red field, gold edging and the double-headed eagle with lion in every hero banner. */
   function addFlags() {
     var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     [].forEach.call(document.querySelectorAll('.hero'), function (hero, i) {
@@ -67,18 +67,19 @@
       var wave = calm ? '' : '<animate attributeName="baseFrequency" dur="16s" values="0.003 0.010;0.005 0.014;0.003 0.010" repeatCount="indefinite"/>';
       var move = calm ? '' : '<animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="300 0" dur="6s" repeatCount="indefinite"/>';
       hero.insertAdjacentHTML('afterbegin',
-        '<div class="hero-flag" aria-hidden="true"><svg viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" focusable="false">' +
+        '<div class="hero-flag" aria-hidden="true">' +
+        '<svg class="hero-flag__field" viewBox="0 0 800 500" preserveAspectRatio="none" focusable="false">' +
         '<defs><filter id="' + id + 'w" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="turbulence" baseFrequency="0.003 0.010" numOctaves="2" seed="4" result="t">' + wave + '</feTurbulence>' +
-        '<feDisplacementMap in="SourceGraphic" in2="t" scale="26" xChannelSelector="R" yChannelSelector="G"/></filter>' +
+        '<feDisplacementMap in="SourceGraphic" in2="t" scale="14" xChannelSelector="R" yChannelSelector="G"/></filter>' +
         '<linearGradient id="' + id + 's" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="300" y2="0" spreadMethod="repeat">' + move +
-        '<stop offset="0" stop-color="#000" stop-opacity="0.18"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.12"/><stop offset="1" stop-color="#000" stop-opacity="0.18"/></linearGradient></defs>' +
+        '<stop offset="0" stop-color="#000" stop-opacity="0.14"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.08"/><stop offset="1" stop-color="#000" stop-opacity="0.14"/></linearGradient></defs>' +
         '<g filter="url(#' + id + 'w)">' +
-        '<rect x="-80" y="-80" width="960" height="660" fill="#CE1126"/>' +
-        '<rect x="-80" y="-80" width="960" height="36" fill="#D4AF37"/>' +
-        '<rect x="-80" y="544" width="960" height="36" fill="#D4AF37"/>' +
-        '<rect x="-80" y="-80" width="36" height="660" fill="#D4AF37"/>' +
-        '<rect x="844" y="-80" width="36" height="660" fill="#D4AF37"/>' +
-        '<rect x="-80" y="-80" width="960" height="660" fill="url(#' + id + 's)"/></g>' +
+        '<rect x="-20" y="-20" width="840" height="540" fill="#CE1126"/>' +
+        '<rect x="-20" y="-20" width="840" height="540" fill="url(#' + id + 's)"/></g>' +
+        '<rect x="0" y="0" width="800" height="500" fill="none" stroke="#D4AF37" stroke-width="22" vector-effect="non-scaling-stroke"/>' +
+        '</svg>' +
+        '<svg class="hero-flag__crest" viewBox="-45 -30 190 160" preserveAspectRatio="xMidYMid meet" focusable="false">' +
+        '<g fill="#D4AF37" stroke="#8A6A12" stroke-width="1" stroke-linejoin="round"><path d="M54 47C60 37 72 25 90 15l-1 8 6 1-4 7 6 3-5 6 6 4-6 5 5 6-8 1 1 7-10-3-2 7-8-6C58 61 55 57 54 53z"/><path d="M49 44c5-3 9-8 10-17l7 1c0 9-5 17-12 23z"/><circle cx="63" cy="22" r="6.5"/><path d="M67 18l11 5-11 5z"/><g transform="translate(100 0) scale(-1 1)"><path d="M54 47C60 37 72 25 90 15l-1 8 6 1-4 7 6 3-5 6 6 4-6 5 5 6-8 1 1 7-10-3-2 7-8-6C58 61 55 57 54 53z"/><path d="M49 44c5-3 9-8 10-17l7 1c0 9-5 17-12 23z"/><circle cx="63" cy="22" r="6.5"/><path d="M67 18l11 5-11 5z"/></g><path d="M50 38c-9 2-11 14-9 25 1 8 5 14 9 18 4-4 8-10 9-18 2-11 0-23-9-25z"/><path d="M43 76l-8 19 10-6 5 9 5-9 10 6-8-19z"/><path d="M42 22l1-8 4 4 3-7 3 7 4-4 1 8z"/></g><path d="M42 45h16v13c0 6-4 10-8 12-4-2-8-6-8-12z" fill="#2A5FA8" stroke="#8A6A12" stroke-width="1"/><path d="M42 58c0 6 4 10 8 12 4-2 8-6 8-12z" fill="#3E8E41"/><g fill="#D4AF37"><ellipse cx="49" cy="53" rx="5" ry="2.4"/><circle cx="54.5" cy="50.3" r="1.9"/><path d="M44 53c-2-1-3-3-2-5 1 2 2 3 3 3zM46 55v3h1.4v-3zM52 55v3h1.4v-3z"/></g>' +
         '</svg></div>');
     });
   }
