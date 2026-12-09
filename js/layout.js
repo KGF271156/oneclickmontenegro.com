@@ -78,9 +78,8 @@
         '<rect x="-20" y="-20" width="840" height="540" fill="url(#' + id + 's)"/></g>' +
         '<rect x="0" y="0" width="800" height="500" fill="none" stroke="#D4AF37" stroke-width="22" vector-effect="non-scaling-stroke"/>' +
         '</svg>' +
-        '<svg class="hero-flag__crest" viewBox="-45 -30 190 160" preserveAspectRatio="xMidYMid meet" focusable="false">' +
-        '<g fill="#D4AF37" stroke="#8A6A12" stroke-width="1" stroke-linejoin="round"><path d="M54 47C60 37 72 25 90 15l-1 8 6 1-4 7 6 3-5 6 6 4-6 5 5 6-8 1 1 7-10-3-2 7-8-6C58 61 55 57 54 53z"/><path d="M49 44c5-3 9-8 10-17l7 1c0 9-5 17-12 23z"/><circle cx="63" cy="22" r="6.5"/><path d="M67 18l11 5-11 5z"/><g transform="translate(100 0) scale(-1 1)"><path d="M54 47C60 37 72 25 90 15l-1 8 6 1-4 7 6 3-5 6 6 4-6 5 5 6-8 1 1 7-10-3-2 7-8-6C58 61 55 57 54 53z"/><path d="M49 44c5-3 9-8 10-17l7 1c0 9-5 17-12 23z"/><circle cx="63" cy="22" r="6.5"/><path d="M67 18l11 5-11 5z"/></g><path d="M50 38c-9 2-11 14-9 25 1 8 5 14 9 18 4-4 8-10 9-18 2-11 0-23-9-25z"/><path d="M43 76l-8 19 10-6 5 9 5-9 10 6-8-19z"/><path d="M42 22l1-8 4 4 3-7 3 7 4-4 1 8z"/></g><path d="M42 45h16v13c0 6-4 10-8 12-4-2-8-6-8-12z" fill="#2A5FA8" stroke="#8A6A12" stroke-width="1"/><path d="M42 58c0 6 4 10 8 12 4-2 8-6 8-12z" fill="#3E8E41"/><g fill="#D4AF37"><ellipse cx="49" cy="53" rx="5" ry="2.4"/><circle cx="54.5" cy="50.3" r="1.9"/><path d="M44 53c-2-1-3-3-2-5 1 2 2 3 3 3zM46 55v3h1.4v-3zM52 55v3h1.4v-3z"/></g>' +
-        '</svg></div>');
+        '<img class="hero-flag__crest" src="' + ROOT + 'assets/montenegro-crest.svg" alt="">' +
+        '</div>');
     });
   }
   function mountFooter() {
