@@ -35,10 +35,11 @@
       '<a href="' + ROOT + 'index.html" class="logo"><span class="mark"></span> OneClick Montenegro</a>' +
       '<nav class="main-nav" aria-label="Main">' + links() + '</nav>' +
       '<div class="header-actions">' +
+      '<a href="' + ROOT + 'noticeboard.html" class="btn btn-primary">Notice Board</a>' +
       '</div>' +
       '<button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="mobile-nav">&#9776;</button>' +
       '</div>' +
-      '<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile">' + links() + '</nav>' +
+      '<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile">' + links() + '<a href="' + ROOT + 'noticeboard.html">Notice Board</a></nav>' +
       '</header>';
   }
   function footerHTML() {
@@ -105,7 +106,7 @@
       if (s) s.insertAdjacentHTML('beforebegin', headerHTML());
       wire();
       onReady(function () {
-        mountFooter(); addFlags();
+        mountFooter(); (function () { var s = document.createElement('script'); s.src = ROOT + 'js/newsletter.js'; document.body.appendChild(s); })(); addFlags();
         // region and news pages draw their banner after load: give it the flag too
         new MutationObserver(function () { addFlags(); }).observe(document.body, { childList: true, subtree: true });
       });
